@@ -1,0 +1,17 @@
+body {
+    background: #000;
+    color: white;
+    display: block;
+    font-family: tahoma;
+    font-weight: bolder;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+a:visited {
+    color: whitesmoke;
+}
+
+a:hover {
+    color: white;
+}
